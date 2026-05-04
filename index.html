@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografis Biogas</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .infographic-container {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Custom timeline line */
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 24px;
+            width: 4px;
+            background-color: #10b982; /* emerald-500 */
+            z-index: 0;
+        }
+        @media (min-width: 768px) {
+            .timeline-line::before {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+</head>
+<body class="py-10 px-4 flex justify-center">
+
+    <!-- Infographic Main Container -->
+    <div class="infographic-container max-w-4xl w-full bg-white rounded-3xl overflow-hidden relative">
+        
+        <!-- HEADER SECTION -->
+        <header class="bg-gradient-to-br from-emerald-500 to-green-700 text-white p-10 text-center relative overflow-hidden">
+            <div class="absolute -top-24 -right-24 text-white opacity-10">
+                <i data-lucide="leaf" style="width: 300px; height: 300px;"></i>
+            </div>
+            <div class="relative z-10">
+                <span class="bg-white text-green-700 text-sm font-bold uppercase tracking-wider py-1 px-3 rounded-full mb-4 inline-block shadow-sm">Energi Alternatif</span>
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 drop-shadow-md">BIOGAS</h1>
+                <p class="text-lg md:text-xl font-light max-w-2xl mx-auto">Energi terbarukan ramah lingkungan yang dihasilkan dari proses fermentasi bahan organik oleh bakteri tanpa oksigen (anaerob).</p>
+            </div>
+        </header>
+
+        <!-- BAHAN BAKU SECTION -->
+        <section class="p-8 md:p-12 bg-emerald-50">
+            <div class="text-center mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 flex items-center justify-center gap-3">
+                    <i data-lucide="recycle" class="text-emerald-600 w-8 h-8"></i>
+                    Bahan Baku Utama
+                </h2>
+                <div class="h-1 w-24 bg-emerald-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center border-b-4 border-amber-500 hover:-translate-y-1 transition-transform">
+                    <div class="bg-amber-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="bird" class="text-amber-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Kotoran Hewan</h3>
+                    <p class="text-sm text-gray-600">Sapi, kerbau, kuda, ayam, babi, dll.</p>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center border-b-4 border-green-500 hover:-translate-y-1 transition-transform">
+                    <div class="bg-green-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="leaf" class="text-green-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Limbah Pertanian</h3>
+                    <p class="text-sm text-gray-600">Sisa panen, jerami, sekam, dedaunan.</p>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center border-b-4 border-red-500 hover:-translate-y-1 transition-transform">
+                    <div class="bg-red-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="trash-2" class="text-red-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Sampah Organik</h3>
+                    <p class="text-sm text-gray-600">Sisa makanan dapur, sayuran busuk, buah.</p>
+                </div>
+                <!-- Item 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-md text-center border-b-4 border-blue-500 hover:-translate-y-1 transition-transform">
+                    <div class="bg-blue-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="droplets" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-800 mb-2">Limbah Cair</h3>
+                    <p class="text-sm text-gray-600">Limbah pabrik tahu, kelapa sawit (POME), RPH.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROSES PEMBUATAN SECTION -->
+        <section class="p-8 md:p-12">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 flex items-center justify-center gap-3">
+                    <i data-lucide="settings" class="text-emerald-600 w-8 h-8"></i>
+                    Proses Pembuatan
+                </h2>
+                <div class="h-1 w-24 bg-emerald-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="relative timeline-line">
+                <!-- Step 1 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center mb-10">
+                    <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 w-full pl-16 md:pl-0">
+                        <div class="bg-white border border-gray-100 p-5 rounded-xl shadow-lg w-full max-w-sm text-left md:text-right">
+                            <h3 class="font-bold text-lg text-emerald-700">1. Pencampuran (Mixing)</h3>
+                            <p class="text-sm text-gray-600 mt-2">Bahan baku (misal kotoran sapi) dicampur dengan air (rasio 1:1) di dalam bak pencampur agar menjadi lumpur (slurry).</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500 text-white border-4 border-white shadow">
+                        <span class="font-bold">1</span>
+                    </div>
+                    <div class="md:w-1/2 w-full hidden md:block"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center mb-10">
+                    <div class="md:w-1/2 w-full hidden md:block"></div>
+                    <div class="absolute left-6 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500 text-white border-4 border-white shadow">
+                        <span class="font-bold">2</span>
+                    </div>
+                    <div class="md:w-1/2 flex justify-start md:pl-12 w-full pl-16 md:pl-12">
+                        <div class="bg-white border border-gray-100 p-5 rounded-xl shadow-lg w-full max-w-sm text-left">
+                            <h3 class="font-bold text-lg text-emerald-700">2. Fermentasi Digester</h3>
+                            <p class="text-sm text-gray-600 mt-2">Lumpur dimasukkan ke reaktor tertutup (Digester). Bakteri anaerob mengurai bahan ini tanpa udara selama 15-20 hari.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center mb-10">
+                    <div class="md:w-1/2 flex justify-start md:justify-end md:pr-12 w-full pl-16 md:pl-0">
+                        <div class="bg-white border border-gray-100 p-5 rounded-xl shadow-lg w-full max-w-sm text-left md:text-right">
+                            <h3 class="font-bold text-lg text-emerald-700">3. Pembentukan Gas</h3>
+                            <p class="text-sm text-gray-600 mt-2">Gas metana (CH4) dan Karbondioksida (CO2) terbentuk dan berkumpul di kubah gas pada bagian atas digester.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-6 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500 text-white border-4 border-white shadow">
+                        <span class="font-bold">3</span>
+                    </div>
+                    <div class="md:w-1/2 w-full hidden md:block"></div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-10 flex flex-col md:flex-row items-center">
+                    <div class="md:w-1/2 w-full hidden md:block"></div>
+                    <div class="absolute left-6 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500 text-white border-4 border-white shadow">
+                        <span class="font-bold">4</span>
+                    </div>
+                    <div class="md:w-1/2 flex justify-start md:pl-12 w-full pl-16 md:pl-12">
+                        <div class="bg-white border border-gray-100 p-5 rounded-xl shadow-lg w-full max-w-sm text-left">
+                            <h3 class="font-bold text-lg text-emerald-700">4. Penyaluran & Output</h3>
+                            <p class="text-sm text-gray-600 mt-2">Gas disalurkan melalui pipa untuk digunakan. Sementara sisa endapan di digester meluap menjadi pupuk organik cair berkualitas (Bioslurry).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MANFAAT SECTION -->
+        <section class="bg-emerald-600 text-white p-8 md:p-12 relative overflow-hidden">
+            <!-- Decorative circle -->
+            <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full border-4 border-white opacity-20 border-dashed"></div>
+            
+            <div class="text-center mb-10 relative z-10">
+                <h2 class="text-2xl md:text-3xl font-bold flex items-center justify-center gap-3 text-white">
+                    <i data-lucide="sparkles" class="text-amber-300 w-8 h-8"></i>
+                    Manfaat / Kegunaan
+                </h2>
+                <div class="h-1 w-24 bg-amber-300 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+                <div class="bg-emerald-700/50 backdrop-blur-sm p-6 rounded-2xl border border-emerald-500 text-center">
+                    <div class="bg-white/20 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="flame" class="text-amber-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Bahan Bakar Memasak</h3>
+                    <p class="text-emerald-100 text-sm">Pengganti LPG atau kayu bakar. Api yang dihasilkan biru, panas, dan tidak menghasilkan asap hitam.</p>
+                </div>
+                
+                <div class="bg-emerald-700/50 backdrop-blur-sm p-6 rounded-2xl border border-emerald-500 text-center">
+                    <div class="bg-white/20 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="zap" class="text-amber-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Pembangkit Listrik</h3>
+                    <p class="text-emerald-100 text-sm">Dapat dikonversi menjadi energi listrik menggunakan generator biogas untuk penerangan desa/rumah.</p>
+                </div>
+
+                <div class="bg-emerald-700/50 backdrop-blur-sm p-6 rounded-2xl border border-emerald-500 text-center">
+                    <div class="bg-white/20 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-lucide="sprout" class="text-amber-300 w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Pupuk Organik (Bioslurry)</h3>
+                    <p class="text-emerald-100 text-sm">Ampas sisa fermentasi kaya akan nutrisi dan sangat baik dijadikan pupuk padat maupun cair untuk pertanian.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLUS MINUS SECTION -->
+        <section class="p-8 md:p-12">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 flex items-center justify-center gap-3">
+                    <i data-lucide="bar-chart-2" class="text-emerald-600 w-8 h-8"></i>
+                    Kelebihan & Kekurangan
+                </h2>
+                <div class="h-1 w-24 bg-emerald-500 mx-auto mt-3 rounded-full"></div>
+            </div>
+
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Kelebihan -->
+                <div class="flex-1 bg-white border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full flex items-start justify-end p-4">
+                        <i data-lucide="thumbs-up" class="text-blue-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-blue-600 mb-6 relative z-10">Kelebihan</h3>
+                    <ul class="space-y-4 relative z-10">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700"><strong>Ramah lingkungan</strong> dan mengurangi emisi gas rumah kaca.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Sumber <strong>energi terbarukan</strong> (tidak akan habis).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Membantu <strong>mengelola limbah/sampah</strong> agar tidak mencemari lingkungan.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Menghasilkan produk sampingan berupa <strong>pupuk berkualitas tinggi</strong>.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="text-blue-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Menghemat biaya pengeluaran bahan bakar rumah tangga (LPG).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kekurangan -->
+                <div class="flex-1 bg-white border border-gray-100 rounded-2xl p-6 md:p-8 shadow-lg relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-red-50 rounded-bl-full flex items-start justify-end p-4">
+                        <i data-lucide="alert-triangle" class="text-red-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-red-600 mb-6 relative z-10">Kekurangan</h3>
+                    <ul class="space-y-4 relative z-10">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x-circle" class="text-red-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700"><strong>Biaya awal tinggi:</strong> Membangun instalasi/digester butuh modal lumayan besar.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x-circle" class="text-red-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Sangat <strong>bergantung pada suhu:</strong> Bakteri optimal pada cuaca hangat. Kurang efektif di daerah sangat dingin.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x-circle" class="text-red-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700"><strong>Tidak se-efisien gas alam:</strong> Masih mengandung pengotor (H2S dll) sehingga butuh pemurnian jika skala industri.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="x-circle" class="text-red-500 w-6 h-6 shrink-0 mt-0.5"></i>
+                            <span class="text-gray-700">Risiko keamanan: Jika desain tidak standar, rentan <strong>kebocoran bau atau risiko terbakar</strong>.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-gray-800 text-gray-400 text-center py-6 text-sm">
+            <p>Infografis Edukasi Energi Terbarukan &copy; 2026</p>
+        </footer>
+
+    </div>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
